@@ -37,8 +37,8 @@
   <rect class="track" x="81.98" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="accent" x="89.13" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="accent" x="96.29" y="162.00" width="5.65" height="2.00" rx="1"/>
-  <rect class="accent" x="103.44" y="159.66" width="5.65" height="4.34" rx="1"/>
-  <rect class="accent" x="110.60" y="157.80" width="5.65" height="6.20" rx="1"/>
+  <rect class="accent" x="103.44" y="158.44" width="5.65" height="5.56" rx="1"/>
+  <rect class="accent" x="110.60" y="161.68" width="5.65" height="2.32" rx="1"/>
   <rect class="track" x="117.75" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="124.90" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="132.06" y="162.00" width="5.65" height="2.00" rx="1"/>
@@ -48,9 +48,9 @@
   <rect class="accent" x="160.67" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="167.83" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="174.98" y="162.00" width="5.65" height="2.00" rx="1"/>
-  <rect class="accent" x="182.13" y="155.94" width="5.65" height="8.06" rx="1"/>
-  <rect class="accent" x="189.29" y="134.87" width="5.65" height="29.13" rx="1"/>
-  <rect class="accent" x="196.44" y="152.23" width="5.65" height="11.77" rx="1"/>
+  <rect class="accent" x="182.13" y="156.13" width="5.65" height="7.87" rx="1"/>
+  <rect class="accent" x="189.29" y="143.62" width="5.65" height="20.38" rx="1"/>
+  <rect class="accent" x="196.44" y="155.66" width="5.65" height="8.34" rx="1"/>
   <rect class="track" x="203.60" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="210.75" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="217.90" y="162.00" width="5.65" height="2.00" rx="1"/>
@@ -71,9 +71,9 @@
   <rect class="track" x="325.21" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="332.37" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="339.52" y="162.00" width="5.65" height="2.00" rx="1"/>
-  <rect class="track" x="346.67" y="162.00" width="5.65" height="2.00" rx="1"/>
+  <rect class="accent" x="346.67" y="156.13" width="5.65" height="7.87" rx="1"/>
   <rect class="accent" x="353.83" y="120.00" width="5.65" height="44.00" rx="1"/>
-  <rect class="accent" x="360.98" y="133.63" width="5.65" height="30.37" rx="1"/>
+  <rect class="accent" x="360.98" y="160.29" width="5.65" height="3.71" rx="1"/>
   <rect class="track" x="368.13" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="375.29" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="382.44" y="162.00" width="5.65" height="2.00" rx="1"/>
