@@ -22,7 +22,7 @@
   <text class="title" x="24" y="34">Contribution activity</text>
   <text class="big" x="86" y="78" text-anchor="middle">561</text>
   <text class="muted" x="86" y="98" text-anchor="middle">Total contributions</text>
-  <text class="big" x="210" y="78" text-anchor="middle">2 days</text>
+  <text class="big" x="210" y="78" text-anchor="middle">0 days</text>
   <text class="muted" x="210" y="98" text-anchor="middle">Current streak</text>
   <text class="big" x="334" y="78" text-anchor="middle">7 days</text>
   <text class="muted" x="334" y="98" text-anchor="middle">Longest streak</text>
@@ -48,9 +48,9 @@
   <rect class="accent" x="160.67" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="167.83" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="174.98" y="162.00" width="5.65" height="2.00" rx="1"/>
-  <rect class="accent" x="182.13" y="148.99" width="5.65" height="15.01" rx="1"/>
-  <rect class="accent" x="189.29" y="153.43" width="5.65" height="10.57" rx="1"/>
-  <rect class="accent" x="196.44" y="162.00" width="5.65" height="2.00" rx="1"/>
+  <rect class="accent" x="182.13" y="143.88" width="5.65" height="20.12" rx="1"/>
+  <rect class="accent" x="189.29" y="157.18" width="5.65" height="6.82" rx="1"/>
+  <rect class="track" x="196.44" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="203.60" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="210.75" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="217.90" y="162.00" width="5.65" height="2.00" rx="1"/>
@@ -71,8 +71,8 @@
   <rect class="track" x="325.21" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="332.37" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="339.52" y="162.00" width="5.65" height="2.00" rx="1"/>
-  <rect class="accent" x="346.67" y="142.85" width="5.65" height="21.15" rx="1"/>
-  <rect class="accent" x="353.83" y="144.22" width="5.65" height="19.78" rx="1"/>
+  <rect class="accent" x="346.67" y="139.78" width="5.65" height="24.22" rx="1"/>
+  <rect class="accent" x="353.83" y="147.29" width="5.65" height="16.71" rx="1"/>
   <rect class="track" x="360.98" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="368.13" y="162.00" width="5.65" height="2.00" rx="1"/>
   <rect class="track" x="375.29" y="162.00" width="5.65" height="2.00" rx="1"/>
