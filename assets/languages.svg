@@ -23,22 +23,22 @@
   <rect class="track" x="24" y="52" width="372" height="10" rx="5"/>
   <clipPath id="bar"><rect x="24" y="52" width="372" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-  <rect x="24.00" y="52" width="215.59" height="10" fill="#F05138"/>
-  <rect x="239.09" y="52" width="52.50" height="10" fill="#7355dd"/>
-  <rect x="291.09" y="52" width="49.59" height="10" fill="#3178c6"/>
-  <rect x="340.18" y="52" width="28.48" height="10" fill="#e34c26"/>
-  <rect x="368.16" y="52" width="11.53" height="10" fill="#f1e05a"/>
-  <rect x="379.19" y="52" width="11.09" height="10" fill="#3572A5"/>
-  <rect x="389.79" y="52" width="3.07" height="10" fill="#519aba"/>
-  <rect x="392.36" y="52" width="1.53" height="10" fill="#663399"/>
+  <rect x="24.00" y="52" width="216.05" height="10" fill="#F05138"/>
+  <rect x="239.55" y="52" width="52.34" height="10" fill="#7355dd"/>
+  <rect x="291.40" y="52" width="49.45" height="10" fill="#3178c6"/>
+  <rect x="340.34" y="52" width="28.40" height="10" fill="#e34c26"/>
+  <rect x="368.25" y="52" width="11.50" height="10" fill="#f1e05a"/>
+  <rect x="379.24" y="52" width="11.06" height="10" fill="#3572A5"/>
+  <rect x="389.80" y="52" width="3.06" height="10" fill="#519aba"/>
+  <rect x="392.37" y="52" width="1.53" height="10" fill="#663399"/>
   <rect x="393.39" y="52" width="3.11" height="10" fill="#8b949e"/>
   </g>
   <circle cx="29" cy="88" r="5" fill="#F05138"/>
   <text class="label" x="40" y="92">Swift</text>
-  <text class="muted" x="194" y="92" text-anchor="end">57.8%</text>
+  <text class="muted" x="194" y="92" text-anchor="end">57.9%</text>
   <circle cx="219" cy="88" r="5" fill="#7355dd"/>
   <text class="label" x="230" y="92">C#</text>
-  <text class="muted" x="384" y="92" text-anchor="end">14.0%</text>
+  <text class="muted" x="384" y="92" text-anchor="end">13.9%</text>
   <circle cx="29" cy="112" r="5" fill="#3178c6"/>
   <text class="label" x="40" y="116">TypeScript</text>
   <text class="muted" x="194" y="116" text-anchor="end">13.2%</text>
